@@ -148,5 +148,5 @@ class SpiderHeckOptions(PerGameCommonOptions):
 #        "trap_chance": 50,
 #        "confetti_explosiveness": ConfettiExplosiveness.range_end,
 #        "player_sprite": PlayerSprite.option_duck,
-    },
-}
+#    },
+#}

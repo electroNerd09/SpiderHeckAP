@@ -20,7 +20,7 @@ def set_all_rules(world: SpiderHeckWorld) -> None:
     # We'll do entrances first, then locations, and then finally we set our victory condition.
 
     set_all_entrance_rules(world)
-    set_all_location_rules(world)
+    #set_all_location_rules(world)
     set_completion_condition(world)
 
 
@@ -99,7 +99,7 @@ def set_all_entrance_rules(world: SpiderHeckWorld) -> None:
     # you can make custom rules by subclassing CustomRule.
 
 
-def set_all_location_rules(world: SpiderHeckWorld) -> None:
+#def set_all_location_rules(world: SpiderHeckWorld) -> None:
     # Location rules work no differently from Entrance rules.
     # Most of our locations are chests that can simply be opened by walking up to them.
     # Thus, their logical requirements are covered by the Entrance rules of the Entrances that were required to
