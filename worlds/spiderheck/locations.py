@@ -85,7 +85,6 @@ def create_all_locations(world: SpiderHeckWorld) -> None:
 def create_regular_locations(world: SpiderHeckWorld) -> None:
     # Finally, we need to put the Locations ("checks") into their regions.
     # Once again, before we do anything, we can grab our regions we created by using world.get_region()
-    lobby = world.get_region("Lobby")
     tiers_of_heck_1 = world.get_region("Tiers of Heck 1")
     tiers_of_heck_2 = world.get_region("Tiers of Heck 2")
     tiers_of_heck_3 = world.get_region("Tiers of Heck 3")
@@ -95,6 +94,26 @@ def create_regular_locations(world: SpiderHeckWorld) -> None:
     tiers_of_heck_7 = world.get_region("Tiers of Heck 7")
     tiers_of_heck_8 = world.get_region("Tiers of Heck 8")
     tiers_of_heck_9 = world.get_region("Tiers of Heck 9")
+
+    tiers_of_heck_1_locations = get_location_names_with_ids(["Basic Heck", "Boomstick", "RPG"])
+    tiers_of_heck_2_locations = get_location_names_with_ids(["Explosive Distancing", "No Ammo", "Accuracy"])
+    tiers_of_heck_3_locations = get_location_names_with_ids(["Wheel of Boom", "Fragile", "Highground"])
+    tiers_of_heck_4_locations = get_location_names_with_ids(["Losing Ground", "Hanging Mines", "Space Balls"])
+    tiers_of_heck_5_locations = get_location_names_with_ids(["Advanced Heck", "Explosive Distancing 2", "Highground 2"])
+    tiers_of_heck_6_locations = get_location_names_with_ids(["No Ammo 2", "Beaming", "Fragile 2"])
+    tiers_of_heck_7_locations = get_location_names_with_ids(["Shootout", "Storm", "Hecksaw"])
+    tiers_of_heck_8_locations = get_location_names_with_ids(["X Ray", "Highground 3", "Sniper"])
+    tiers_of_heck_9_locations = get_location_names_with_ids(["Master of Heck", "Very Explosive", "Endurance"])
+
+    tiers_of_heck_1.add_locations(tiers_of_heck_1_locations, SpiderHeckLocation)
+    tiers_of_heck_2.add_locations(tiers_of_heck_2_locations, SpiderHeckLocation)
+    tiers_of_heck_3.add_locations(tiers_of_heck_3_locations, SpiderHeckLocation)
+    tiers_of_heck_4.add_locations(tiers_of_heck_4_locations, SpiderHeckLocation)
+    tiers_of_heck_5.add_locations(tiers_of_heck_5_locations, SpiderHeckLocation)
+    tiers_of_heck_6.add_locations(tiers_of_heck_6_locations, SpiderHeckLocation)
+    tiers_of_heck_7.add_locations(tiers_of_heck_7_locations, SpiderHeckLocation)
+    tiers_of_heck_8.add_locations(tiers_of_heck_8_locations, SpiderHeckLocation)
+    tiers_of_heck_9.add_locations(tiers_of_heck_9_locations, SpiderHeckLocation)
 
     # One way to create locations is by just creating them directly via their constructor.
     #bottom_left_chest = SpiderHeckLocation(

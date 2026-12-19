@@ -5,12 +5,12 @@ from typing import TYPE_CHECKING
 from rule_builder.options import OptionFilter
 from rule_builder.rules import Has, HasAll, Rule
 
-from .options import HardMode
+#from .options import HardMode
 
 if TYPE_CHECKING:
     from .world import SpiderHeckWorld
 
-HAS_KEY = Has("Key")  # Hmm, what could this be? A little foreshadowing perhaps? :) You'll find out if you keep reading!
+#HAS_KEY = Has("Key")  # Hmm, what could this be? A little foreshadowing perhaps? :) You'll find out if you keep reading!
 
 
 def set_all_rules(world: SpiderHeckWorld) -> None:
@@ -45,15 +45,15 @@ def set_all_entrance_rules(world: SpiderHeckWorld) -> None:
     # For this, we need a rule that says "player has a Sword".
     # We can use a "Has"-type rule from the rule_builder module for this.
     #can_destroy_bush = Has("Sword")
-    tier1_unlocked = Has("Tiers_of_Heck_1")
-    tier2_unlocked = Has("Tiers_of_Heck_2")
-    tier3_unlocked = Has("Tiers_of_Heck_3")
-    tier4_unlocked = Has("Tiers_of_Heck_4")
-    tier5_unlocked = Has("Tiers_of_Heck_5")
-    tier6_unlocked = Has("Tiers_of_Heck_6")
-    tier7_unlocked = Has("Tiers_of_Heck_7")
-    tier8_unlocked = Has("Tiers_of_Heck_8")
-    tier9_unlocked = Has("Tiers_of_Heck_9")
+    tier1_unlocked = Has("Tiers of Heck 1")
+    tier2_unlocked = Has("Tiers of Heck 2")
+    tier3_unlocked = Has("Tiers of Heck 3")
+    tier4_unlocked = Has("Tiers of Heck 4")
+    tier5_unlocked = Has("Tiers of Heck 5")
+    tier6_unlocked = Has("Tiers of Heck 6")
+    tier7_unlocked = Has("Tiers of Heck 7")
+    tier8_unlocked = Has("Tiers of Heck 8")
+    tier9_unlocked = Has("Tiers of Heck 9")
 
     # Now we can set our "can_destroy_bush" rule to the entrance which requires slashing a bush to clear the path.
     # The easiest way to do this is by calling world.set_rule, which works for both Locations and Entrances.
